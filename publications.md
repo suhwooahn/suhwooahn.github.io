@@ -3,7 +3,7 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
-(Forthcoming) Toff, T., **Ahn, S.**, Bagrov, G., Doll, M., Grannan, C., Ofori, M., & Tuleassi, J. “I guess my ‘For You’ page is doing what I asked it to do”: Folk theories of information discovery on TikTok and Instagram. *New Media & Society*.
+(Forthcoming) Toff, B., **Ahn, S.**, Bagrov, G., Doll, M., Grannan, C., Ofori, M., & Tuleassi, J. “I guess my ‘For You’ page is doing what I asked it to do”: Folk theories of information discovery on TikTok and Instagram. *New Media & Society*.
 
 **Ahn, S.** (2026). Comparing Nuclear Power Policy Frames in Government Press Releases and News Coverage Using a Large Language Model. *Journal of Political Communication, 82*, 53-99. [In Korean]. https://doi.org/10.35731/kpca.2026..82.002
 
